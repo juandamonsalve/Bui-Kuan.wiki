@@ -9,10 +9,12 @@ ____________________
 
 ### Diagrama tecnologico
 ![image](https://github.com/juandamonsalve/Bui-Kuan/assets/144630412/2e8b0ecf-797c-4e0c-9dc4-631c232ad0d2)
+
 Imagen diagrama tecnologico Bui Kuan 
 ____________________
 
 ### Diagrama de flujo
 ![image](https://github.com/juandamonsalve/Bui-Kuan/assets/144630412/dedb47d4-2f45-4926-9fdf-40a9e6f7d2f5)
+
 Imagen diagrama de flujo (interaccion con usuario)
 ____________________
