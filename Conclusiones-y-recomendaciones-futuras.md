@@ -5,6 +5,16 @@ La ejecución del proyecto implicó desafíos prácticos y teóricos que, si bie
 El diseño del prototipo integró sensores y microcontroladores, demostrando la aplicación práctica de la teoría de sistemas embebidos. La sinergia entre hardware y software se destaca como un componente esencial para el éxito del proyecto, alineándose con los principios fundamentales de los sistemas embebidos.
 ____________________
 ### Recomendaciones para trabajos futuros
+
+Después de todos los errores teoricos y practicos cometidos durante el desarrollo de Bui Kuan, proponemos algunas recomendaciones para guiar nuestro proximo proyecto.
+Primero que todo, proponemos una planificación más detallada. Antes de lanzarnos al vacio, es necesario realizar un análisis exhaustivo de los requisitos, recursos necesarios y posibles obstáculos. Esta planificación nos dará una visión más clara y nos ayudará a anticipar y abordar desafíos.
+Además, es necesario desarrollar pruebas continuas de la programacion e implementacion del prototipo a lo largo de todo el proceso. No es necesario llegar hasta el final para identificar todos los problemas que tiene el proyectos. Por lo tanto, hacer pruebas frecuentes nos permitirán corregir errores desde el principio y mejorar la calidad del proyecto.
+Adicionalmente, es fundamental tener un conocimiento profundo de las herramientas y plataformas que utilizaremos. Entender las especificaciones técnicas evitará posibles problemas de incompatibilidad y malentendidos durante el desarrollo.
+Tambien es esencial promover la colaboración entre nosotros, buscando la participacion de cada individuo y buscar asesoramiento de expertos como profesores y tutores cuando sea necesario. 
+Por otro lado, toca estar actualizados en las tecnologías y metodologías relevantes. La capacitación continua en programación, diseño y otras habilidades pertinentes mejorará la ejecución y reducirá la probabilidad de errores.
+Otro aspecto que hizo falta, fue elaborar la documentación, para así registrar cada aspecto del proyecto, desde procesos de programación hasta decisiones de diseño. Una documentación completa facilitará la resolución de problemas y será valiosa para futuros proyectos.
+Finalmente, decir que gracias a estos errores fue que aprendimos la importancia de la adaptabilidad y la mejora continua para garantizar la precisión y confiabilidad de los resultados, por lo que todo es parte de un proceso de aprendizaje.
+
 ___________________
 ### Referentes
 
