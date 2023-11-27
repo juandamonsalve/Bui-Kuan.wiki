@@ -19,3 +19,5 @@ ____________________
 ![image](https://github.com/juandamonsalve/Bui-Kuan/assets/144630412/d851ffd5-183c-45f1-8467-d131c9410b38)
 ![image](https://github.com/juandamonsalve/Bui-Kuan/assets/144630412/3c4615fc-4124-49ed-ad34-ca74de4b80e0)
 ![image](https://github.com/juandamonsalve/Bui-Kuan/assets/144630412/39d83dca-c412-406a-b9bb-dc7684452f53)
+
+Imagenes cronograma del proyecto
