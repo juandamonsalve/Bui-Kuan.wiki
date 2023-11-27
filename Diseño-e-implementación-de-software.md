@@ -1008,6 +1008,9 @@ class Pulso():
 			print("Voltaje =", voltaje)
 			time.sleep(0.25)  
 
+https://youtu.be/HWK6Ddg8HGs
+Video explicacion codigo
+
 ## SPO2temp
 
 from pulsometro import Pulso
