@@ -17,12 +17,20 @@ Imagen Diseño corte 3d
 
 Imagen Diseño corte laser
 
-Imágenes de evidencias de implementación
+#### Imágenes de evidencias de implementación
 
 ![IMG-20231114-WA0011](https://github.com/juandamonsalve/Bui-Kuan/assets/144630412/ef40fb71-155d-4fa1-8083-1ea9d1ffbe12)
 
+Imagen ruptura parte superior del modelo
+
 ![IMG-20231114-WA0026](https://github.com/juandamonsalve/Bui-Kuan/assets/144630412/9f473b2a-ec46-482d-9fea-bec86246343e)
+
+Imagen parte superior
 
 ![IMG-20231114-WA0001](https://github.com/juandamonsalve/Bui-Kuan/assets/144630412/0de763e0-c910-4ce2-beaf-a5a8b9b62cc6)
 
+Imagen prototipo recien impreso
+
 ![IMG-20231114-WA0003](https://github.com/juandamonsalve/Bui-Kuan/assets/144630412/509133f4-861a-406d-9ce8-75615251ef04)
+
+Imagen prototipo recien impreso de frente
