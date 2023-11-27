@@ -50,6 +50,10 @@ Imagen PBC dentro de prototipo
 
 #### Imagen de la PCB con componentes soldados
 
+![IMG-20231121-WA0008](https://github.com/juandamonsalve/Bui-Kuan/assets/144630412/edb991c2-d5b5-4bae-a004-d0559e53a6f4)
+
+Imagen componente regletas a soldar
+
 ![a4c6388d-7963-4763-bc46-37b87477e648](https://github.com/juandamonsalve/Bui-Kuan/assets/144630412/e2c36661-0c7c-4585-a512-507ed44abb28)
 
  Imagen avance soldadura
