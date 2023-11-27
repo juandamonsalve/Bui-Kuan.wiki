@@ -2,9 +2,29 @@
 
 ### Imágenes sobre los diseños creados (papel/tablero) sobre las tecnologías a usar
 
+![Screenshot_2023-11-15-13-04-03-709_com google android gm](https://github.com/juandamonsalve/Bui-Kuan/assets/144630412/3ce2912b-654f-478a-a91b-0b3c96605587)
+
+Imagen cotizacion PCB
+
 ### Diseño de PCB en KiCad (teniendo presente el siguiente contenido):
 
+![IMG-20231114-WA0023](https://github.com/juandamonsalve/Bui-Kuan/assets/144630412/e4f7401f-6553-42d6-899f-17534533a136)
+
+Imagen PCB 2D
+
+![IMG-20231117-WA0009](https://github.com/juandamonsalve/Bui-Kuan/assets/144630412/8708c568-2ebe-432a-80cc-ea6f3298ea87)
+
+Imagen diseño 2D kicad
+
+![image](https://github.com/juandamonsalve/Bui-Kuan/assets/144630412/3e143fc3-7839-47ee-b98e-339fe890daed)
+
+Imagen diseño 3d Kicad
+
 #### Diseño esquemático del circuito en pdf y png
+
+![image (1)](https://github.com/juandamonsalve/Bui-Kuan/assets/144630412/8ac7db9d-0dee-4a75-af03-1ac8d6a29cfc)
+
+Imagen diseño esquematico del circuito
 
 #### Diseño de PCB layout (ruteo)
 
@@ -29,6 +49,14 @@ Imagen resultado PCB implementada
 Imagen PBC dentro de prototipo
 
 #### Imagen de la PCB con componentes soldados
+
+![a4c6388d-7963-4763-bc46-37b87477e648](https://github.com/juandamonsalve/Bui-Kuan/assets/144630412/e2c36661-0c7c-4585-a512-507ed44abb28)
+
+ Imagen avance soldadura
+
+![IMG_3964](https://github.com/juandamonsalve/Bui-Kuan/assets/144630412/9ee3ece0-0a31-4953-b89b-3b0e003ba9b8)
+
+ iMagen PCB soldada por atras
 
 ![2400eb5a-340a-4f0c-9fce-b893b7f3644f](https://github.com/juandamonsalve/Bui-Kuan/assets/144630412/af60f732-abdc-4a40-83f3-852ba9c950e8)
 
