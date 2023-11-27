@@ -19,3 +19,15 @@ Imagen sensor MAX30102 roto
 ![IMG-20231120-WA0000](https://github.com/juandamonsalve/Bui-Kuan/assets/144630412/461a26c3-1119-4e7a-952a-91f4947e68c8)
 
 Imagen PCB mal hecha (mas grande que la impresion 3D)
+
+https://github.com/juandamonsalve/Bui-Kuan/assets/144630412/065c1322-e40c-4aee-8773-e29e4a1edb80
+
+Video desarrollo informe en Latex
+
+https://github.com/juandamonsalve/Bui-Kuan/assets/144630412/1f3ae2bc-34a6-4c58-bf50-ab89b6563e59
+
+Video configuracion de sensores
+
+https://github.com/juandamonsalve/Bui-Kuan/assets/144630412/5c604b4e-9cd4-4f18-9a60-6d6966930030
+
+Video sensor MAX30102
