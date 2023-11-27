@@ -1,1 +1,45 @@
-luego
+### Simulaciones según haya sido necesario (opcional)
+
+### Imágenes sobre los diseños creados (papel/tablero) sobre las tecnologías a usar
+
+### Diseño de PCB en KiCad (teniendo presente el siguiente contenido):
+
+#### Diseño esquemático del circuito en pdf y png
+
+#### Diseño de PCB layout (ruteo)
+
+#### Imagen png en 3d del diseño final de la PCB
+
+![IMG-20231117-WA0015](https://github.com/juandamonsalve/Bui-Kuan/assets/144630412/5c07868c-856c-45d9-b845-f44ee5e81ec8)
+
+Imagen PCB diseño impreso
+
+![c40c3c15-8c4e-43a5-91a4-d3054eed37cf](https://github.com/juandamonsalve/Bui-Kuan/assets/144630412/29a8aa1b-cb86-4acc-9eac-91af9529ed83)
+
+Imagen PCB en prototipo 3D
+
+#### Fotografías de la PCB implementada
+
+![IMG_3966](https://github.com/juandamonsalve/Bui-Kuan/assets/144630412/2ba2d07f-2004-4ca2-805f-cfe10e908bf5)
+
+Imagen resultado PCB implementada
+
+![IMG_3956](https://github.com/juandamonsalve/Bui-Kuan/assets/144630412/c6a46fbe-4ecb-4eaa-8653-714a4fdb4fae)
+
+Imagen PBC dentro de prototipo
+
+#### Imagen de la PCB con componentes soldados
+
+![2400eb5a-340a-4f0c-9fce-b893b7f3644f](https://github.com/juandamonsalve/Bui-Kuan/assets/144630412/af60f732-abdc-4a40-83f3-852ba9c950e8)
+
+Imagen proceso de soldar de componentes en PCB
+
+![IMG-20231121-WA0013](https://github.com/juandamonsalve/Bui-Kuan/assets/144630412/aeb8387b-3719-4a60-bb1a-56337a865d81)
+
+Imagen proceso de soldado de componentes en PCB
+
+#### Imagen de la PCB con los sensores, actuadores y demás componentes interconectados
+
+![IMG_3965](https://github.com/juandamonsalve/Bui-Kuan/assets/144630412/18298842-debb-42fa-97a8-916f9537c0c8)
+
+Imagen PBC resultado con sensores 
