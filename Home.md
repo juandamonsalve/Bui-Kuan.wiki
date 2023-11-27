@@ -17,11 +17,13 @@ ______________________
 ### Poster
 
 ![image](https://github.com/juandamonsalve/Bui-Kuan/assets/144630412/58760668-79c6-4810-bfb6-67a20c428278)
+
 Imagen poster usado en Ingenia Futuro
 _______________________
 
 ### Imagen resultado final
 ![IMG_3967](https://github.com/juandamonsalve/Bui-Kuan/assets/144630412/0b9e47c0-489a-4ece-b758-46408da982f8)
+
 Imagen prototipo final Bui Kuan
 ______________________
 
