@@ -58,6 +58,10 @@ class CircularBuffer(object):
             return 0
         return temp.popleft()
 
+![IMG_20231110_174322](https://github.com/juandamonsalve/Bui-Kuan/assets/144630412/c0170f17-eee6-43f8-80d0-057aa5d6b8b4)
+
+Imagen codigo 
+
 ##frec
 
 from machine import Pin, Timer, SoftI2C
@@ -128,6 +132,10 @@ class Respiraciones():
                     self.respiraciones += 1  # Use self.respiraciones instead of respirations
                 last_state = current_state
             time.sleep(0.03)  # espera un poco para la siguiente lectura
+
+![IMG-20231102-WA0005](https://github.com/juandamonsalve/Bui-Kuan/assets/144630412/c9659260-b11c-4118-9c81-06b2599efb9f)
+
+Imagen codigo
 
 ## MAX30102
 
