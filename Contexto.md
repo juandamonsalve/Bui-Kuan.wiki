@@ -5,6 +5,11 @@ Sora, un municipio con características demográficas y geográficas particulare
 La situación se agrava por las vulnerabilidades sanitarias de la población, como se revela en el Análisis de la Situación de Salud (ASIS) del municipio. Causas principales de morbilidad, como enfermedades cardiovasculares, respiratorias y neoplasias, se vinculan a la dieta y estilo de vida de la población, así como a la falta de acceso a servicios básicos.
 Además, el municipio enfrenta desafíos como el subdesarrollo tecnológico, altos índices de pobreza y falta de instalaciones de saneamiento y acceso a agua potable. La ausencia de una cultura de higiene contribuye a la propagación de enfermedades, aumentando la presión sobre un sistema de salud ya saturado.
 _____________________
+
 #### Objetivos
 Objetivo general: Mejorar la atención médica en la región rural de Sora, a través de la implementación de Bui-Kuan, para la monitorización de signos vitales.
 Objetivos especificos: Reducir la saturación hospitalaria en Sora, optimizando la capacidad de atención médica. Proporcionar una solución efectiva y asequible, mejorando la precisión en el diagnóstico y tratamiento de los pacientes.
+____________________
+
+#### Alcance
+El alcance del proyecto Bui-Kuan abarca el diseño, desarrollo e implementación de un sistema integral de monitoreo y detección temprana de riesgos cardiovasculares en la población de Sora. 
