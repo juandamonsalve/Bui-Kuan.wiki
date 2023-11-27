@@ -1,3 +1,7 @@
+### Modelo Conceptual
+![IMG_20231126_121040](https://github.com/juandamonsalve/Bui-Kuan/assets/144630412/47f60844-9802-4d91-a8d6-bce898955778)
+___________________
+
 ### Diseño o adaptación del case (caja contenedora del proyecto)
 Diseño corte 3d o corte láser
 ![IMG-20231112-WA0019](https://github.com/juandamonsalve/Bui-Kuan/assets/144630412/14dde0f3-7780-4f8c-8466-5973774d5e15)
