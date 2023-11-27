@@ -139,7 +139,7 @@ from utime import sleep_ms, ticks_diff, ticks_ms
 from circular_buffer import CircularBuffer
 
 #I2C address (7-bit address)
-MAX3010X_I2C_ADDRESS = 0x57  # Right-shift of 0xAE, 0xAF
+MAX3010X_I2C_ADDRESS = 0x57  #Right-shift of 0xAE, 0xAF
 
 #Status Registers
 MAX30105_INT_STAT_1 = 0x00
@@ -156,10 +156,10 @@ MAX30105_FIFO_DATA = 0x07
 #Configuration Registers
 MAX30105_FIFO_CONFIG = 0x08
 MAX30105_MODE_CONFIG = 0x09
-MAX30105_PARTICLE_CONFIG = 0x0A  # Sometimes listed as 'SPO2' in datasheet (pag.11)
-MAX30105_LED1_PULSE_AMP = 0x0C  # IR
-MAX30105_LED2_PULSE_AMP = 0x0D  # RED
-MAX30105_LED3_PULSE_AMP = 0x0E  # GREEN (when available)
+MAX30105_PARTICLE_CONFIG = 0x0A  #Sometimes listed as 'SPO2' in datasheet (pag.11)
+MAX30105_LED1_PULSE_AMP = 0x0C  #IR
+MAX30105_LED2_PULSE_AMP = 0x0D  #RED
+MAX30105_LED3_PULSE_AMP = 0x0E  #GREEN (when available)
 MAX30105_LED_PROX_AMP = 0x10
 MAX30105_MULTI_LED_CONFIG_1 = 0x11
 MAX30105_MULTI_LED_CONFIG_2 = 0x12
@@ -198,7 +198,7 @@ MAX30105_INT_DIE_TEMP_RDY_MASK = ~0b00000010
 MAX30105_INT_DIE_TEMP_RDY_ENABLE = 0x02
 MAX30105_INT_DIE_TEMP_RDY_DISABLE = 0x00
 
-# FIFO data queue configuration
+#FIFO data queue configuration
 MAX30105_SAMPLE_AVG_MASK = ~0b11100000
 MAX30105_SAMPLE_AVG_1 = 0x00
 MAX30105_SAMPLE_AVG_2 = 0x20
@@ -210,7 +210,7 @@ MAX30105_SAMPLE_AVG_32 = 0xA0
 MAX30105_ROLLOVER_MASK = 0xEF
 MAX30105_ROLLOVER_ENABLE = 0x10
 MAX30105_ROLLOVER_DISABLE = 0x00
-# Mask for 'almost full' interrupt (defaults to 32 samples)
+#Mask for 'almost full' interrupt (defaults to 32 samples)
 MAX30105_A_FULL_MASK = 0xF0
 
 #Mode configuration commands (page 19)
