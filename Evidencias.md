@@ -11,3 +11,11 @@ La transición entre estas plataformas no sólo suscitó problemas de compatibil
 En el ámbito teórico, nos encontramos con desafíos relacionados con la aplicación de la ley de Kirchhoff en el sensor de temperatura, donde la necesidad de conexiones adicionales con resistencias no estaba inicialmente clara. Asimismo, se cometió el error de aplicar una fuente de 5 voltios a la pantalla LED y al sensor de sonido, diseñados para operar a 3.3 voltios, resultando en un riesgo de daño para estos componentes. Estos errores resaltan la importancia de la comprensión detallada de las especificaciones técnicas de los dispositivos utilizados y la necesidad de una cuidadosa planificación eléctrica para evitar situaciones de sobrevoltaje que podrían comprometer la integridad de los componentes electrónicos
 .
 Para finalizar, se puede establecer una relación entre estos errores y los principios de la lógica clásica. Los problemas de ambigüedad en la interpretación de señales de sonido como respiraciones y la violación de la identidad en la integración de códigos de Arduino en la plataforma ESP32 reflejan la importancia de aplicar rigurosamente los principios lógicos en el diseño y desarrollo de sistemas. Además, la situación donde la reflexión de la luz en el sensor MAX30102 generó resultados contradictorios destaca la necesidad de una definición precisa de criterios para evitar interpretaciones erróneas. Estas relaciones subrayan la importancia de la coherencia lógica en cada etapa del proyecto para garantizar su éxito y la eficacia de los resultados.
+
+![IMG-20231122-WA0027](https://github.com/juandamonsalve/Bui-Kuan/assets/144630412/e32c1388-18b7-437b-8448-b6936737eb02)
+
+Imagen sensor MAX30102 roto
+
+![IMG-20231120-WA0000](https://github.com/juandamonsalve/Bui-Kuan/assets/144630412/461a26c3-1119-4e7a-952a-91f4947e68c8)
+
+Imagen PCB mal hecha (mas grande que la impresion 3D)
