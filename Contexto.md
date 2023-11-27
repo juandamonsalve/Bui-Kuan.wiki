@@ -1,4 +1,4 @@
-#### Problematica
+### Problematica
 La situación de la salud en Colombia presenta desafíos complejos y sistémicos, evidenciando una infraestructura sanitaria insuficientemente equipada para atender las diversas regiones del país. Este problema se traduce en el abandono estatal y en el funcionamiento disfuncional de numerosas instalaciones, especialmente en zonas rurales.
 En este contexto, nuestro proyecto se centra en abordar la saturación de los centros de salud, con un enfoque específico en el Centro de Salud Santa Bárbara en Sora, Boyacá. La elección de este problema surge de las experiencias personales de miembros del equipo originarios de zonas rurales adyacentes, que reflejan los desafíos a nivel nacional, especialmente en el régimen subsidiado de salud de Colombia.
 Sora, un municipio con características demográficas y geográficas particulares, enfrenta un problema significativo de hacinamiento en su único centro de salud. Este centro, con servicios limitados y personal insuficiente, atiende a toda una población de aproximadamente 3,188 habitantes, según el censo de población DANE del 2023.
@@ -6,10 +6,10 @@ La situación se agrava por las vulnerabilidades sanitarias de la población, co
 Además, el municipio enfrenta desafíos como el subdesarrollo tecnológico, altos índices de pobreza y falta de instalaciones de saneamiento y acceso a agua potable. La ausencia de una cultura de higiene contribuye a la propagación de enfermedades, aumentando la presión sobre un sistema de salud ya saturado.
 _____________________
 
-#### Objetivos
+### Objetivos
 Objetivo general: Mejorar la atención médica en la región rural de Sora, a través de la implementación de Bui-Kuan, para la monitorización de signos vitales.
 Objetivos especificos: Reducir la saturación hospitalaria en Sora, optimizando la capacidad de atención médica. Proporcionar una solución efectiva y asequible, mejorando la precisión en el diagnóstico y tratamiento de los pacientes.
 ____________________
 
-#### Alcance
+### Alcance
 El alcance del proyecto Bui-Kuan abarca el diseño, desarrollo e implementación de un sistema integral de monitoreo y detección temprana de riesgos cardiovasculares en la población de Sora. 
