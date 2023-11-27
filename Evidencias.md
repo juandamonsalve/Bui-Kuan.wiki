@@ -31,3 +31,11 @@ Video configuracion de sensores
 https://github.com/juandamonsalve/Bui-Kuan/assets/144630412/5c604b4e-9cd4-4f18-9a60-6d6966930030
 
 Video sensor MAX30102
+
+### Album de fotos de pulpos
+
+![e73ef0d3-fcd4-4bc7-ada3-7cdd4ced5268](https://github.com/juandamonsalve/Bui-Kuan/assets/144630412/1b9d912e-545f-487d-aaa9-ac9a849c4dd2)
+![f538ac86-3a06-463a-8443-4ef47fb8c2ca](https://github.com/juandamonsalve/Bui-Kuan/assets/144630412/da3411f3-6f16-4963-b0be-06e488b683f9)
+![IMG-20231114-WA0015](https://github.com/juandamonsalve/Bui-Kuan/assets/144630412/40195b84-76cf-4c8b-924a-cbb95dee8118)
+![IMG-20231114-WA0018](https://github.com/juandamonsalve/Bui-Kuan/assets/144630412/cc2d171a-f275-4914-a0ae-d637f1828c48)
+![IMG-20231114-WA0019](https://github.com/juandamonsalve/Bui-Kuan/assets/144630412/3e2fbeeb-4191-49f3-85a9-90e98365ab5e)
