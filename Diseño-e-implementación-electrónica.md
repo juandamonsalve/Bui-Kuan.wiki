@@ -18,6 +18,10 @@ https://drive.google.com/file/d/110Vs_GTfRvF2mMbrbnYKI2LnKGLSG11u/view?usp=shari
 
 PDF diseño esquematico del circuito
 
+https://drive.google.com/file/d/1N2QPSzp61WJV8_WLGXBtWovTs30ZXhd5/view?usp=sharing
+
+PNG diseño esquematico del circuito
+
 ![image (1)](https://github.com/juandamonsalve/Bui-Kuan/assets/144630412/8ac7db9d-0dee-4a75-af03-1ac8d6a29cfc)
 
 Imagen diseño esquematico del circuito
