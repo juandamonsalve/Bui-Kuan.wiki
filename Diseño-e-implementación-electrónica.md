@@ -1,6 +1,8 @@
-### Simulaciones según haya sido necesario (opcional)
+### Modelo Conceptual
 
-### Imágenes sobre los diseños creados (papel/tablero) sobre las tecnologías a usar
+![IMG_20231126_121040](https://github.com/juandamonsalve/Bui-Kuan/assets/144630412/47f60844-9802-4d91-a8d6-bce898955778)
+
+Imagen sobre los diseños creado en papel sobre las tecnologías a usar
 
 ![Screenshot_2023-11-15-13-04-03-709_com google android gm](https://github.com/juandamonsalve/Bui-Kuan/assets/144630412/3ce2912b-654f-478a-a91b-0b3c96605587)
 
