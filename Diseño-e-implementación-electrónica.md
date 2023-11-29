@@ -22,7 +22,7 @@ Imagen diseño 3d Kicad
 
 #### Diseño esquemático del circuito en pdf y png
 
-
+https://drive.google.com/file/d/110Vs_GTfRvF2mMbrbnYKI2LnKGLSG11u/view?usp=sharing
 
 PDF diseño esquematico del circuito
 
