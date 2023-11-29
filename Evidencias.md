@@ -32,6 +32,14 @@ https://github.com/juandamonsalve/Bui-Kuan/assets/144630412/5c604b4e-9cd4-4f18-9
 
 Video sensor MAX30102
 
+![IMG-20231114-WA0023](https://github.com/juandamonsalve/Bui-Kuan/assets/144630412/e4f7401f-6553-42d6-899f-17534533a136)
+
+Imagen Error GND PCB
+
+![IMG-20231117-WA0009](https://github.com/juandamonsalve/Bui-Kuan/assets/144630412/8708c568-2ebe-432a-80cc-ea6f3298ea87)
+
+Imagen Trabajo de la PCB
+
 ### Album de fotos de pulpos
 
 ![e73ef0d3-fcd4-4bc7-ada3-7cdd4ced5268](https://github.com/juandamonsalve/Bui-Kuan/assets/144630412/1b9d912e-545f-487d-aaa9-ac9a849c4dd2)
