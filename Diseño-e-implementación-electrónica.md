@@ -14,11 +14,11 @@ Imagen diseño 3d Kicad
 
 #### Diseño esquemático del circuito en pdf y png
 
-https://drive.google.com/file/d/110Vs_GTfRvF2mMbrbnYKI2LnKGLSG11u/view?usp=sharing
+https://github.com/juandamonsalve/Bui-Kuan/blob/main/dise%C3%B1o%20PCB/tarbiukuan.pdf
 
 PDF diseño esquematico del circuito
 
-https://drive.google.com/file/d/1N2QPSzp61WJV8_WLGXBtWovTs30ZXhd5/view?usp=sharing
+https://github.com/juandamonsalve/Bui-Kuan/blob/main/dise%C3%B1o%20PCB/dise%C3%B1o%20pcb%20PNG.png
 
 PNG diseño esquematico del circuito
 
