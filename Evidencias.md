@@ -32,6 +32,10 @@ https://github.com/juandamonsalve/Bui-Kuan/assets/144630412/5c604b4e-9cd4-4f18-9
 
 Video sensor MAX30102
 
+![Screenshot_2023-11-15-13-04-03-709_com google android gm](https://github.com/juandamonsalve/Bui-Kuan/assets/144630412/3ce2912b-654f-478a-a91b-0b3c96605587)
+
+Imagen error gnd
+
 ![IMG-20231114-WA0023](https://github.com/juandamonsalve/Bui-Kuan/assets/144630412/e4f7401f-6553-42d6-899f-17534533a136)
 
 Imagen Error GND PCB
