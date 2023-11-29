@@ -1,9 +1,3 @@
-### Modelo Conceptual
-
-![IMG_20231126_121040](https://github.com/juandamonsalve/Bui-Kuan/assets/144630412/47f60844-9802-4d91-a8d6-bce898955778)
-
-Imagen dibujo esquema Bui Kuan
-___________________
 
 ### Diseño o adaptación del case (caja contenedora del proyecto)
 
