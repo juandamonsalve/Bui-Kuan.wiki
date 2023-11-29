@@ -10,13 +10,7 @@ Imagen cotizacion PCB
 
 ### Diseño de PCB en KiCad 
 
-![IMG-20231114-WA0023](https://github.com/juandamonsalve/Bui-Kuan/assets/144630412/e4f7401f-6553-42d6-899f-17534533a136)
 
-Imagen PCB 2D
-
-![IMG-20231117-WA0009](https://github.com/juandamonsalve/Bui-Kuan/assets/144630412/8708c568-2ebe-432a-80cc-ea6f3298ea87)
-
-Imagen diseño 2D kicad
 
 ![image](https://github.com/juandamonsalve/Bui-Kuan/assets/144630412/3e143fc3-7839-47ee-b98e-339fe890daed)
 
