@@ -28,3 +28,4 @@ Imagen prototipo final Bui Kuan
 ______________________
 
 ### Video del proyecto
+https://youtu.be/8Gwf9EBZiks?si=23_erCGqkUz2gJgZ
