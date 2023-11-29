@@ -10,7 +10,7 @@ Imagen explacion funcionamiento sensor LM393
 
 ![image](https://github.com/juandamonsalve/Bui-Kuan/assets/144630412/73bd4411-ea4c-4933-b269-0dd1b8dca1b9)
 
-Imagen diagram teoría del control
+Imagen diagrama teoría del control
 
 #### Código sobre las diferentes pruebas unitarias de sensores y actuadores
 
